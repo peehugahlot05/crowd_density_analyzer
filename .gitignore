@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.env
+models/*.pth
+models/*.pt
+static/outputs/
+
+
+
+yolov8n.pt

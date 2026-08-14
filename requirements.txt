@@ -1,0 +1,12 @@
+# Dependencies for the Hugging Face Space (Gradio SDK, ZeroGPU hardware).
+# Gradio itself is provided by the Space runtime (sdk_version in README.md).
+# ZeroGPU needs the default (CUDA) build of torch and a supported version.
+# torch 2.8.0 is a currently-supported ZeroGPU version; torchvision 0.23.0 pairs with it.
+spaces
+torch==2.8.0
+torchvision==0.23.0
+ultralytics
+opencv-python-headless
+Pillow
+numpy
+gdown
