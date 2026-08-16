@@ -2,7 +2,7 @@
 
 # 👥 Crowd Density Analyzer
 
-> Analyze crowd density in any image using **YOLOv8** for person detection and **CSRNet** for density estimation — with a heatmap overlay and an automatic high-density alert.
+> Analyze crowd density in any image using **YOLOv8** for person detection and **CSRNet** for density estimation, with a heatmap overlay and an automatic high-density alert.
 
 <p align="center">
   <img src="https://img.shields.io/badge/Python-3.10+-3776AB?logo=python&logoColor=white" alt="Python" />
@@ -120,7 +120,7 @@ Then open the printed local URL (Gradio) or <http://localhost:5000> (Flask).
 
 ## ☁️ Deployment (Hugging Face Spaces)
 
-This repo is configured to deploy as a **Gradio Space on ZeroGPU** — the YAML
+This repo is configured to deploy as a **Gradio Space on ZeroGPU**, the YAML
 block at the top of this file tells Spaces which SDK and entry file to use.
 
 ```bash
@@ -138,4 +138,4 @@ Released under the [MIT License](LICENSE).
 
 ---
 
-<p align="center">Built with ❤️ using YOLOv8 &amp; CSRNet</p>
+
