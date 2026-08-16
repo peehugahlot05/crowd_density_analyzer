@@ -1,14 +1,4 @@
----
-title: Crowd Density Analyzer
-emoji: 👥
-colorFrom: blue
-colorTo: indigo
-sdk: gradio
-sdk_version: 4.44.1
-app_file: gradio_app.py
-pinned: false
-license: mit
----
+
 
 # 👥 Crowd Density Analyzer
 
