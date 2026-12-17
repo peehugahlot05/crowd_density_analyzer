@@ -132,6 +132,13 @@ The Space installs `requirements.txt`, downloads the model weights, and serves
 `gradio_app.py`. A ZeroGPU GPU is attached only while an image is being analyzed
 (via the `@spaces.GPU` decorator).
 
+## 🤝 Contributors
+
+- Peehu Gahlot ([@peehugahlot05](https://github.com/peehugahlot05))
+- Gaurisha Malhotra ([@Gauri-sh4](https://github.com/Gauri-sh4))
+- Khushboo Khattar
+  
+
 ## 📄 License
 
 Released under the [MIT License](LICENSE).
